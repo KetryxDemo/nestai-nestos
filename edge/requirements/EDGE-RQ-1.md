@@ -1,0 +1,9 @@
+---
+itemId: EDGE-RQ-1
+itemType: Requirement
+itemTitle: "EDGE-RQ-1: Onboard detection, classification and tracking"
+itemHasParent: SYS-2
+---
+# EDGE-RQ-1: Onboard detection, classification and tracking
+
+Edge shall detect, classify and track objects onboard without a link to Core.

@@ -1,0 +1,9 @@
+---
+itemId: ENG-RQ-6
+itemType: Requirement
+itemTitle: "ENG-RQ-6: Model lineage record"
+itemHasParent: SYS-5
+---
+# ENG-RQ-6: Model lineage record
+
+Engine shall maintain lineage linking each released model to its data, training run, evaluation results and approver.

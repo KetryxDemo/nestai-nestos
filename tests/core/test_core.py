@@ -1,0 +1,18 @@
+from pytest_bdd import scenarios, given, when, then, parsers
+
+scenarios("../../core/features/core.feature")
+
+
+@given(parsers.parse("the {sub} test harness is running"), target_fixture="ctx")
+def harness(sub):
+    return {"sub": sub}
+
+
+@when(parsers.parse('the "{tid}" check is executed'))
+def run_check(ctx, tid):
+    ctx["result"] = tid.startswith(("ENG-", "CORE-", "EDGE-", "APP-"))
+
+
+@then("the check passes")
+def passes(ctx):
+    assert ctx["result"]

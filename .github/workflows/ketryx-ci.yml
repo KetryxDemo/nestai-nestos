@@ -1,0 +1,53 @@
+name: NestOS verification -> Ketryx
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - sub: engine
+            project_var: KETRYX_PROJECT_ENG
+          - sub: core
+            project_var: KETRYX_PROJECT_CORE
+          - sub: edge
+            project_var: KETRYX_PROJECT_EDGE
+          - sub: apps
+            project_var: KETRYX_PROJECT_APP
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install test dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Run ${{ matrix.sub }} suite (pytest-bdd -> Cucumber JSON)
+        run: |
+          mkdir -p reports
+          pytest tests/${{ matrix.sub }} --cucumberjson=reports/${{ matrix.sub }}-cucumber.json
+
+      - name: Normalise Cucumber JSON for Ketryx
+        if: always()
+        run: python scripts/normalize_cucumber.py reports/${{ matrix.sub }}-cucumber.json ${{ matrix.sub }}/
+
+      - name: Report ${{ matrix.sub }} executions to Ketryx
+        if: always()
+        uses: Ketryx/ketryx-github-action@v1
+        with:
+          ketryx-url: https://demo.ketryx.com
+          project: ${{ vars[matrix.project_var] }}
+          api-key: ${{ secrets.KETRYX_API_KEY }}
+          build-name: nestos-${{ matrix.sub }}-ci
+          test-cucumber-path: reports/${{ matrix.sub }}-cucumber.json
