@@ -2,7 +2,7 @@
 itemId: APP-RQ-3
 itemType: Requirement
 itemTitle: "APP-RQ-3: ISR Analyst application"
-itemHasParent: SYS-6
+itemHasParent: SYS-RQ-6
 ---
 # APP-RQ-3: ISR Analyst application
 

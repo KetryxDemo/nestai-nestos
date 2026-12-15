@@ -2,7 +2,7 @@
 itemId: APP-RQ-1
 itemType: Requirement
 itemTitle: "APP-RQ-1: Application SDK on Core APIs"
-itemHasParent: SYS-6
+itemHasParent: SYS-RQ-6
 ---
 # APP-RQ-1: Application SDK on Core APIs
 

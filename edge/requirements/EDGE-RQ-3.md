@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-3
 itemType: Requirement
 itemTitle: "EDGE-RQ-3: Autonomous fail-safe on link loss"
-itemHasParent: SYS-3
+itemHasParent: SYS-RQ-3
 ---
 # EDGE-RQ-3: Autonomous fail-safe on link loss
 

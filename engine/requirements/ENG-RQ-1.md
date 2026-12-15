@@ -2,7 +2,7 @@
 itemId: ENG-RQ-1
 itemType: Requirement
 itemTitle: "ENG-RQ-1: Operational data capture"
-itemHasParent: SYS-4
+itemHasParent: SYS-RQ-4
 ---
 # ENG-RQ-1: Operational data capture
 

@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-2
 itemType: Requirement
 itemTitle: "EDGE-RQ-2: Vision-based navigation in GNSS-denied conditions"
-itemHasParent: SYS-3
+itemHasParent: SYS-RQ-3
 ---
 # EDGE-RQ-2: Vision-based navigation in GNSS-denied conditions
 

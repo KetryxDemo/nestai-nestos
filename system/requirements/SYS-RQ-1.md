@@ -1,0 +1,8 @@
+---
+itemId: SYS-RQ-1
+itemType: Requirement
+itemTitle: "SYS-RQ-1: Human authorization of consequential actions"
+---
+# SYS-RQ-1: Human authorization of consequential actions
+
+NestOS shall require explicit, attributable human approval before any consequential action (tasking, effector release, model deployment) is executed.

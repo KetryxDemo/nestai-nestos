@@ -2,7 +2,7 @@
 itemId: ENG-RQ-3
 itemType: Requirement
 itemTitle: "ENG-RQ-3: Synthetic data generation"
-itemHasParent: SYS-4
+itemHasParent: SYS-RQ-4
 ---
 # ENG-RQ-3: Synthetic data generation
 

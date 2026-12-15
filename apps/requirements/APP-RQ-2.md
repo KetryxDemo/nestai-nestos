@@ -2,7 +2,7 @@
 itemId: APP-RQ-2
 itemType: Requirement
 itemTitle: "APP-RQ-2: Application permission model"
-itemHasParent: SYS-1
+itemHasParent: SYS-RQ-1
 ---
 # APP-RQ-2: Application permission model
 

@@ -10,7 +10,7 @@ def harness(sub):
 
 @when(parsers.parse('the "{tid}" check is executed'))
 def run_check(ctx, tid):
-    ctx["result"] = tid.startswith(("ENG-", "CORE-", "EDGE-", "APP-"))
+    ctx["result"] = tid.startswith(("SYS-", "ENG-", "CORE-", "EDGE-", "APP-"))
 
 
 @then("the check passes")

@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-1
 itemType: Requirement
 itemTitle: "EDGE-RQ-1: Onboard detection, classification and tracking"
-itemHasParent: SYS-2
+itemHasParent: SYS-RQ-2
 ---
 # EDGE-RQ-1: Onboard detection, classification and tracking
 

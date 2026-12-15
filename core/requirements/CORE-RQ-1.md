@@ -2,7 +2,7 @@
 itemId: CORE-RQ-1
 itemType: Requirement
 itemTitle: "CORE-RQ-1: Multi-source sensor fusion"
-itemHasParent: SYS-6
+itemHasParent: SYS-RQ-6
 ---
 # CORE-RQ-1: Multi-source sensor fusion
 

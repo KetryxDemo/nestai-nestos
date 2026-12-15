@@ -2,7 +2,7 @@
 itemId: CORE-RQ-6
 itemType: Requirement
 itemTitle: "CORE-RQ-6: Legacy C2 and allied interface"
-itemHasParent: SYS-6
+itemHasParent: SYS-RQ-6
 ---
 # CORE-RQ-6: Legacy C2 and allied interface
 

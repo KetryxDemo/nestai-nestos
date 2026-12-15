@@ -2,7 +2,7 @@
 itemId: CORE-RQ-2
 itemType: Requirement
 itemTitle: "CORE-RQ-2: Explainable AI decision support"
-itemHasParent: SYS-1
+itemHasParent: SYS-RQ-1
 ---
 # CORE-RQ-2: Explainable AI decision support
 

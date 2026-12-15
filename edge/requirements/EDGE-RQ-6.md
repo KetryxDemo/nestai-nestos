@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-6
 itemType: Requirement
 itemTitle: "EDGE-RQ-6: Verified model updates"
-itemHasParent: SYS-4
+itemHasParent: SYS-RQ-4
 ---
 # EDGE-RQ-6: Verified model updates
 

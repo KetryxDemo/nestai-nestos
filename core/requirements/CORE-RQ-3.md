@@ -2,7 +2,7 @@
 itemId: CORE-RQ-3
 itemType: Requirement
 itemTitle: "CORE-RQ-3: Mission planning and tasking"
-itemHasParent: SYS-1
+itemHasParent: SYS-RQ-1
 ---
 # CORE-RQ-3: Mission planning and tasking
 

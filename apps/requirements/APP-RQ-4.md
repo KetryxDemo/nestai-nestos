@@ -2,7 +2,7 @@
 itemId: APP-RQ-4
 itemType: Requirement
 itemTitle: "APP-RQ-4: Counter-UAS application"
-itemHasParent: SYS-1
+itemHasParent: SYS-RQ-1
 ---
 # APP-RQ-4: Counter-UAS application
 

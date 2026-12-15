@@ -2,7 +2,7 @@
 itemId: ENG-RQ-6
 itemType: Requirement
 itemTitle: "ENG-RQ-6: Model lineage record"
-itemHasParent: SYS-5
+itemHasParent: SYS-RQ-5
 ---
 # ENG-RQ-6: Model lineage record
 

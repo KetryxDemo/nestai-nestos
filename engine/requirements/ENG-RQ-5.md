@@ -2,7 +2,7 @@
 itemId: ENG-RQ-5
 itemType: Requirement
 itemTitle: "ENG-RQ-5: Human-approved model release gate"
-itemHasParent: SYS-1, SYS-4
+itemHasParent: SYS-RQ-1, SYS-RQ-4
 ---
 # ENG-RQ-5: Human-approved model release gate
 
