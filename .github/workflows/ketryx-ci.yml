@@ -44,7 +44,7 @@ jobs:
 
       - name: Report ${{ matrix.sub }} executions to Ketryx
         if: always()
-        uses: Ketryx/ketryx-github-action@v1
+        uses: Ketryx/ketryx-github-action@v2
         with:
           ketryx-url: https://demo.ketryx.com
           project: ${{ vars[matrix.project_var] }}
