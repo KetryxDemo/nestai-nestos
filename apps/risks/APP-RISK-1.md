@@ -1,11 +1,11 @@
 ---
 itemId: APP-RISK-1
 itemType: Risk
-itemTitle: "APP-RISK-1: Third-party app escalates privileges"
+itemTitle: APP-RISK-1 - Third-party app escalates privileges
 itemIsRiskControlledBy: APP-RQ-2
 Risk assessment methodologies: FMEA
 ---
-# APP-RISK-1: Third-party app escalates privileges
+# APP-RISK-1 - Third-party app escalates privileges
 
 An application accesses data or functions beyond its manifest.
 

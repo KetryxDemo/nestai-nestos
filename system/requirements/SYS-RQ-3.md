@@ -1,9 +1,9 @@
 ---
 itemId: SYS-RQ-3
 itemType: Requirement
-itemTitle: "SYS-RQ-3: Operation in GPS- and comms-denied environments"
+itemTitle: SYS-RQ-3 - Operation in GPS- and comms-denied environments
 itemHasParent: SYS-3
 ---
-# SYS-RQ-3: Operation in GPS- and comms-denied environments
+# SYS-RQ-3 - Operation in GPS- and comms-denied environments
 
 NestOS shall continue mission execution with degraded or denied GNSS and intermittent datalinks, failing safe when limits are exceeded.

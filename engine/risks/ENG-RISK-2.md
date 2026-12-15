@@ -1,11 +1,11 @@
 ---
 itemId: ENG-RISK-2
 itemType: Risk
-itemTitle: "ENG-RISK-2: Unsigned or tampered model published"
+itemTitle: ENG-RISK-2 - Unsigned or tampered model published
 itemIsRiskControlledBy: ENG-SW-5
 Risk assessment methodologies: FMEA
 ---
-# ENG-RISK-2: Unsigned or tampered model published
+# ENG-RISK-2 - Unsigned or tampered model published
 
 Model artefact altered between registry and fleet.
 

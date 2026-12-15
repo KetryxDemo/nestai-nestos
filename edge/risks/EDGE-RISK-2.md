@@ -1,11 +1,11 @@
 ---
 itemId: EDGE-RISK-2
 itemType: Risk
-itemTitle: "EDGE-RISK-2: Undetected GNSS spoofing"
+itemTitle: EDGE-RISK-2 - Undetected GNSS spoofing
 itemIsRiskControlledBy: EDGE-SW-2
 Risk assessment methodologies: FMEA
 ---
-# EDGE-RISK-2: Undetected GNSS spoofing
+# EDGE-RISK-2 - Undetected GNSS spoofing
 
 Spoofed GNSS accepted as valid position.
 

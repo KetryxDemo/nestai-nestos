@@ -1,11 +1,11 @@
 ---
 itemId: EDGE-RISK-1
 itemType: Risk
-itemTitle: "EDGE-RISK-1: Perception misses or misclassifies object onboard"
+itemTitle: EDGE-RISK-1 - Perception misses or misclassifies object onboard
 itemIsRiskControlledBy: EDGE-RQ-1
 Risk assessment methodologies: FMEA
 ---
-# EDGE-RISK-1: Perception misses or misclassifies object onboard
+# EDGE-RISK-1 - Perception misses or misclassifies object onboard
 
 Onboard model fails under unseen conditions (weather, camouflage).
 

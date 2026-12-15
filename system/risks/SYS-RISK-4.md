@@ -1,11 +1,11 @@
 ---
 itemId: SYS-RISK-4
 itemType: Risk
-itemTitle: "SYS-RISK-4: Adversarial poisoning of training data"
+itemTitle: SYS-RISK-4 - Adversarial poisoning of training data
 itemIsRiskControlledBy: ENG-SW-1
 Risk assessment methodologies: FMEA
 ---
-# SYS-RISK-4: Adversarial poisoning of training data
+# SYS-RISK-4 - Adversarial poisoning of training data
 
 Adversary injects manipulated field data or synthetic artefacts into the Engine training pipeline.
 

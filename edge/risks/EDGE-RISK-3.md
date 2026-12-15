@@ -1,11 +1,11 @@
 ---
 itemId: EDGE-RISK-3
 itemType: Risk
-itemTitle: "EDGE-RISK-3: Compute module thermal throttling"
+itemTitle: EDGE-RISK-3 - Compute module thermal throttling
 itemIsRiskControlledBy: EDGE-RQ-3
 Risk assessment methodologies: FMEA
 ---
-# EDGE-RISK-3: Compute module thermal throttling
+# EDGE-RISK-3 - Compute module thermal throttling
 
 High ambient temperature throttles compute, increasing perception latency.
 

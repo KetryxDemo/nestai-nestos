@@ -1,11 +1,11 @@
 ---
 itemId: CORE-RISK-1
 itemType: Risk
-itemTitle: "CORE-RISK-1: Track fusion merges distinct objects"
+itemTitle: CORE-RISK-1 - Track fusion merges distinct objects
 itemIsRiskControlledBy: CORE-RQ-1
 Risk assessment methodologies: FMEA
 ---
-# CORE-RISK-1: Track fusion merges distinct objects
+# CORE-RISK-1 - Track fusion merges distinct objects
 
 Fusion incorrectly merges or splits tracks from different sources.
 

@@ -1,11 +1,11 @@
 ---
 itemId: CORE-RISK-3
 itemType: Risk
-itemTitle: "CORE-RISK-3: Approval policy bypass"
+itemTitle: CORE-RISK-3 - Approval policy bypass
 itemIsRiskControlledBy: CORE-SW-4
 Risk assessment methodologies: FMEA
 ---
-# CORE-RISK-3: Approval policy bypass
+# CORE-RISK-3 - Approval policy bypass
 
 A software path emits tasking without an approval token.
 

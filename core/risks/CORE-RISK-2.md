@@ -1,11 +1,11 @@
 ---
 itemId: CORE-RISK-2
 itemType: Risk
-itemTitle: "CORE-RISK-2: Decision support presents unsupported recommendation"
+itemTitle: CORE-RISK-2 - Decision support presents unsupported recommendation
 itemIsRiskControlledBy: CORE-RQ-2
 Risk assessment methodologies: FMEA
 ---
-# CORE-RISK-2: Decision support presents unsupported recommendation
+# CORE-RISK-2 - Decision support presents unsupported recommendation
 
 Language/report analysis produces a recommendation not grounded in source data.
 

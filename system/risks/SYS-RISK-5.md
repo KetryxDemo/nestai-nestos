@@ -1,11 +1,11 @@
 ---
 itemId: SYS-RISK-5
 itemType: Risk
-itemTitle: "SYS-RISK-5: Compromise of datalink or command channel"
+itemTitle: SYS-RISK-5 - Compromise of datalink or command channel
 itemIsRiskControlledBy: SYS-RQ-1, SYS-RQ-3, EDGE-RQ-5
 Risk assessment methodologies: FMEA
 ---
-# SYS-RISK-5: Compromise of datalink or command channel
+# SYS-RISK-5 - Compromise of datalink or command channel
 
 Attacker intercepts or injects messages on the Edge–Core link.
 
