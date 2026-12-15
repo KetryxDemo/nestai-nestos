@@ -2,6 +2,7 @@
 itemId: SYS-RQ-6
 itemType: Requirement
 itemTitle: "SYS-RQ-6: Multi-vendor and allied interoperability"
+itemHasParent: SYS-5
 ---
 # SYS-RQ-6: Multi-vendor and allied interoperability
 

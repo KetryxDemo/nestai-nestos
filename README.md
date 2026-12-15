@@ -10,6 +10,6 @@ Demo repository for the NestOS Ketryx environment. All requirements, specs, hard
 | `edge/` | NestOS Edge | EDGE |
 | `apps/` | NestOS Applications | APP |
 
-System requirements (`SYS-RQ-n`) and system risks (`SYS-RISK-n`) live in `system/`. Subsystem requirements point at them with `itemHasParent`.
+Business requirements are Jira issues in project SYS (SYS-1, SYS-2, ...), written by people who do not work in Git. System requirements (`SYS-RQ-n`) and system risks (`SYS-RISK-n`) live in `system/` and point up to the business requirements with `itemHasParent`. Subsystem requirements point at them with `itemHasParent`.
 
 Manual system tests and hardware-in-the-loop tests are not run in CI; they are written and executed in Ketryx. Jira holds the work: tasks, anomalies and change requests.

@@ -2,6 +2,7 @@
 itemId: SYS-RQ-4
 itemType: Requirement
 itemTitle: "SYS-RQ-4: Adaptive capability update cycle"
+itemHasParent: SYS-4
 ---
 # SYS-RQ-4: Adaptive capability update cycle
 
