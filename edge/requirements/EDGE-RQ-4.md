@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-4
 itemType: Requirement
 itemTitle: EDGE-RQ-4 - Swarm peer-to-peer detection sharing
-itemHasParent: SYS-RQ-6, KXITM0H7QFNQHA092SR7AVCVSW2DPRS
+itemHasParent: SYS-RQ-6
 ---
 # EDGE-RQ-4 - Swarm peer-to-peer detection sharing
 

@@ -2,7 +2,7 @@
 itemId: ENG-RQ-6
 itemType: Requirement
 itemTitle: ENG-RQ-6 - Model lineage record
-itemHasParent: SYS-RQ-5, KXITM16PZ228JZF8ZTABXVRGECCN1JT
+itemHasParent: SYS-RQ-5
 ---
 # ENG-RQ-6 - Model lineage record
 

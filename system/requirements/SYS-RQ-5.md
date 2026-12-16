@@ -2,7 +2,7 @@
 itemId: SYS-RQ-5
 itemType: Requirement
 itemTitle: SYS-RQ-5 - End-to-end audit trail
-itemHasParent: SYS-1, KXITM1KMY4BBEPM9PNS6SKCYCSQFMQD
+itemHasParent: SYS-1
 ---
 # SYS-RQ-5 - End-to-end audit trail
 

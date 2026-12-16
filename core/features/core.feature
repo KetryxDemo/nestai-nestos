@@ -14,14 +14,14 @@ Feature: NestOS Core automated verification
     When the "CORE-TC-2" check is executed
     Then the check passes
 
-  @id:CORE-TC-3 @tests:CORE-RQ-4 @tests:CORE-RQ-3 @tests:CORE-SW-3 @tests:CORE-SW-4 @tests:KXITM5ZM1FGE23C9638PH9H17D0GDJM
+  @id:CORE-TC-3 @tests:CORE-RQ-4 @tests:CORE-RQ-3 @tests:CORE-SW-3 @tests:CORE-SW-4 @tests:KXITM5ZM1FGE23C9638PH9H17D0GDJM @tests:KXITM0H7QFNQHA092SR7AVCVSW2DPRS
   Scenario: CORE-TC-3 Tasking requires approval token
     # Attempt tasking via every API path without approval; verify rejection.
     Given the core test harness is running
     When the "CORE-TC-3" check is executed
     Then the check passes
 
-  @id:CORE-TC-4 @tests:CORE-RQ-5 @tests:CORE-SW-4 @tests:KXITM5ZM1FGE23C9638PH9H17D0GDJM
+  @id:CORE-TC-4 @tests:CORE-RQ-5 @tests:CORE-SW-4 @tests:KXITM5ZM1FGE23C9638PH9H17D0GDJM @tests:KXITM0H7QFNQHA092SR7AVCVSW2DPRS
   Scenario: CORE-TC-4 Audit log hash chain integrity
     # Modify a historic log entry; verify chain verification fails and alerts.
     Given the core test harness is running

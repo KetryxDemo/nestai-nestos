@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-1
 itemType: Requirement
 itemTitle: EDGE-RQ-1 - Onboard detection, classification and tracking
-itemHasParent: SYS-RQ-2, KXITM0H7QFNQHA092SR7AVCVSW2DPRS
+itemHasParent: SYS-RQ-2
 ---
 # EDGE-RQ-1 - Onboard detection, classification and tracking
 

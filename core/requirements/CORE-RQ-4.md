@@ -2,7 +2,7 @@
 itemId: CORE-RQ-4
 itemType: Requirement
 itemTitle: CORE-RQ-4 - Human approval workflow
-itemHasParent: SYS-RQ-1, KXITM0H7QFNQHA092SR7AVCVSW2DPRS
+itemHasParent: SYS-RQ-1
 ---
 # CORE-RQ-4 - Human approval workflow
 

@@ -2,7 +2,7 @@
 itemId: EDGE-RQ-5
 itemType: Requirement
 itemTitle: EDGE-RQ-5 - Human control at critical steps
-itemHasParent: SYS-RQ-1, KXITM0H7QFNQHA092SR7AVCVSW2DPRS
+itemHasParent: SYS-RQ-1
 ---
 # EDGE-RQ-5 - Human control at critical steps
 

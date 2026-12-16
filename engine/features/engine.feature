@@ -21,14 +21,14 @@ Feature: NestOS Engine automated verification
     When the "ENG-TC-3" check is executed
     Then the check passes
 
-  @id:ENG-TC-4 @tests:ENG-RQ-4 @tests:ENG-SW-4 @tests:ENG-RQ-6 @tests:KXITM3T2F1R0MD49RXR7ZT87GC1CJDJ
+  @id:ENG-TC-4 @tests:ENG-RQ-4 @tests:ENG-SW-4 @tests:ENG-RQ-6 @tests:KXITM3T2F1R0MD49RXR7ZT87GC1CJDJ @tests:KXITM16PZ228JZF8ZTABXVRGECCN1JT
   Scenario: ENG-TC-4 Training reproducibility check
     # Rebuild a released model from its lineage record; verify weights hash matches.
     Given the engine test harness is running
     When the "ENG-TC-4" check is executed
     Then the check passes
 
-  @id:ENG-TC-5 @tests:ENG-RQ-5 @tests:ENG-SW-5 @tests:KXITM3T2F1R0MD49RXR7ZT87GC1CJDJ
+  @id:ENG-TC-5 @tests:ENG-RQ-5 @tests:ENG-SW-5 @tests:KXITM3T2F1R0MD49RXR7ZT87GC1CJDJ @tests:KXITM552EGMCBCS9X2V443D18WDCW1K
   Scenario: ENG-TC-5 Release gate blocks unapproved model
     # Attempt publish without approval and with failing benchmark; verify both are blocked.
     Given the engine test harness is running

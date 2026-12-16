@@ -2,7 +2,7 @@
 itemId: SYS-RQ-1
 itemType: Requirement
 itemTitle: SYS-RQ-1 - Human authorization of consequential actions
-itemHasParent: SYS-1, KXITM1KMY4BBEPM9PNS6SKCYCSQFMQD
+itemHasParent: SYS-1
 ---
 # SYS-RQ-1 - Human authorization of consequential actions
 

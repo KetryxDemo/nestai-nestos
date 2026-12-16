@@ -2,7 +2,7 @@
 itemId: CORE-RQ-5
 itemType: Requirement
 itemTitle: CORE-RQ-5 - Tamper-evident audit log
-itemHasParent: SYS-RQ-5, KXITM0H7QFNQHA092SR7AVCVSW2DPRS
+itemHasParent: SYS-RQ-5
 ---
 # CORE-RQ-5 - Tamper-evident audit log
 
