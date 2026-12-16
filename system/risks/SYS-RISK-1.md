@@ -10,6 +10,8 @@ Risk assessment methodologies: FMEA
 
 Autonomy logic or software fault issues tasking or effector command without operator authorization.
 
+IEC 61508: 1-7.4
+
 ## Item fields
 
 ### Hazard
@@ -24,4 +26,20 @@ Unintended engagement, fratricide or collateral damage.
 ### Risk controls description
 Mandatory approval gate in Core; Edge rejects unsigned critical commands.
 
-IEC 61508: 1-7.4
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

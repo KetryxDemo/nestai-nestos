@@ -22,3 +22,21 @@ Malicious behaviour on assets.
 
 ### Risk controls description
 Code-signing of model artefacts; Edge verifies signature before load.
+
+### Initial severity
+Medium
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+Medium
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

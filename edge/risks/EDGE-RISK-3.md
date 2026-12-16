@@ -22,3 +22,21 @@ Delayed detection and navigation updates.
 
 ### Risk controls description
 Thermal design margin, latency watchdog triggers fail-safe.
+
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

@@ -22,3 +22,21 @@ Unauthorised action.
 
 ### Risk controls description
 Single tasking egress through Approval Service; token verification at Edge.
+
+### Initial severity
+High
+
+### Initial harm probability
+Low
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

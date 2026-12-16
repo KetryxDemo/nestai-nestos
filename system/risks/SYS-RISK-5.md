@@ -10,6 +10,8 @@ Risk assessment methodologies: FMEA
 
 Attacker intercepts or injects messages on the Edge–Core link.
 
+IEC 61508: 1-7.4
+
 ## Item fields
 
 ### Hazard
@@ -24,4 +26,20 @@ Hijacked assets, leaked tactical picture.
 ### Risk controls description
 Mutual authentication, encrypted links, command signing, link-loss autonomy.
 
-IEC 61508: 1-7.4
+### Initial severity
+High
+
+### Initial harm probability
+High
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

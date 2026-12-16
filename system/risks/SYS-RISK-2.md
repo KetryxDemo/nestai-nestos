@@ -10,6 +10,8 @@ Risk assessment methodologies: FMEA
 
 A retrained model with regressions is deployed to Edge/Core and misclassifies objects in theatre.
 
+IEC 61508: 1-7.4
+
 ## Item fields
 
 ### Hazard
@@ -24,4 +26,20 @@ Wrong operational decisions; loss of trust in the system.
 ### Risk controls description
 Release gate with regression benchmark, human sign-off, staged rollout and rollback.
 
-IEC 61508: 1-7.4
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Low
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

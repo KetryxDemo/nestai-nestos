@@ -22,3 +22,21 @@ Data leak or unauthorised tasking.
 
 ### Risk controls description
 Sandbox enforcement and permission review at app onboarding.
+
+### Initial severity
+Medium
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+Medium
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

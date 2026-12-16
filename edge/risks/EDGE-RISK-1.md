@@ -22,3 +22,21 @@ Missed threat or wrong action.
 
 ### Risk controls description
 Confidence thresholds, human confirmation, field data feed to Engine gap detection.
+
+### Initial severity
+High
+
+### Initial harm probability
+High
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

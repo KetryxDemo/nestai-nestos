@@ -22,3 +22,21 @@ Misclassification in theatre.
 
 ### Risk controls description
 Mixed real/synthetic evaluation sets; real-data-only holdout gate.
+
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

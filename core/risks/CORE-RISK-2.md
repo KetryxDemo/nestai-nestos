@@ -22,3 +22,21 @@ Operator acts on fabricated information.
 
 ### Risk controls description
 Mandatory source citation; recommendations without sources are suppressed.
+
+### Initial severity
+Medium
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+High
+
+### Residual severity
+Medium
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Medium

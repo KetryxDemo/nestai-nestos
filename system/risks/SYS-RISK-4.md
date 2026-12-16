@@ -10,6 +10,8 @@ Risk assessment methodologies: FMEA
 
 Adversary injects manipulated field data or synthetic artefacts into the Engine training pipeline.
 
+IEC 61508: 1-7.4
+
 ## Item fields
 
 ### Hazard
@@ -24,4 +26,20 @@ Systematically degraded or backdoored models in the field.
 ### Risk controls description
 Data provenance, signed ingestion, anomaly screening, curated holdout sets.
 
-IEC 61508: 1-7.4
+### Initial severity
+Medium
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+Medium
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

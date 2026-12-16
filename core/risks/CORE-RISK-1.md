@@ -22,3 +22,21 @@ Wrong situational picture drives bad decisions.
 
 ### Risk controls description
 Association confidence thresholds; operator track-split controls; fusion regression suite.
+
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+Medium
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

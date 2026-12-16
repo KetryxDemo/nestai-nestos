@@ -10,6 +10,8 @@ Risk assessment methodologies: FMEA
 
 GNSS is jammed or spoofed and the asset relies on corrupted position data.
 
+IEC 61508: 1-7.4
+
 ## Item fields
 
 ### Hazard
@@ -24,4 +26,20 @@ Loss of the asset, airspace incursion, mission failure.
 ### Risk controls description
 Vision-based positioning, spoofing detection, fail-safe return/loiter behaviour.
 
-IEC 61508: 1-7.4
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+High
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low

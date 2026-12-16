@@ -22,3 +22,21 @@ Asset diverted or lost.
 
 ### Risk controls description
 GNSS/visual cross-check, spoofing detector, fall back to visual nav.
+
+### Initial severity
+High
+
+### Initial harm probability
+Medium
+
+### Initial occurrence probability
+High
+
+### Residual severity
+High
+
+### Residual harm probability
+Low
+
+### Residual occurrence probability
+Low
