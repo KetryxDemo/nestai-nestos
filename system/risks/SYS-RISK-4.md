@@ -5,6 +5,16 @@ itemTitle: SYS-RISK-4 - Adversarial poisoning of training data
 itemIsRiskControlledBy: ENG-SW-1
 itemHasParent: KXITM7RF6R5G49Q9ADB733C9YZ4H6JW
 Risk assessment methodologies: FMEA
+Initial likelihood of occurrence (P1): Medium
+Initial likelihood of harm (P2): Medium
+Initial total probability: Probable
+Initial severity: Medium
+Initial risk evaluation: Moderate
+Residual likelihood of occurrence (P1): Low
+Residual likelihood of harm (P2): Low
+Residual total probability: Rare
+Residual severity: Medium
+Residual risk evaluation: Minor
 ---
 # SYS-RISK-4 - Adversarial poisoning of training data
 
@@ -25,21 +35,3 @@ Systematically degraded or backdoored models in the field.
 
 ### Risk controls description
 Data provenance, signed ingestion, anomaly screening, curated holdout sets.
-
-### Initial severity
-Medium
-
-### Initial harm probability
-Medium
-
-### Initial occurrence probability
-Medium
-
-### Residual severity
-Medium
-
-### Residual harm probability
-Low
-
-### Residual occurrence probability
-Low

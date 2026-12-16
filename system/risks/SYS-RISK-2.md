@@ -5,6 +5,16 @@ itemTitle: SYS-RISK-2 - Fielded model misclassifies targets after update
 itemIsRiskControlledBy: SYS-RQ-4, EDGE-RQ-6
 itemHasParent: KXITM7RF6R5G49Q9ADB733C9YZ4H6JW
 Risk assessment methodologies: FMEA
+Initial likelihood of occurrence (P1): Low
+Initial likelihood of harm (P2): Medium
+Initial total probability: Rare
+Initial severity: High
+Initial risk evaluation: Moderate
+Residual likelihood of occurrence (P1): Low
+Residual likelihood of harm (P2): Low
+Residual total probability: Rare
+Residual severity: Medium
+Residual risk evaluation: Minor
 ---
 # SYS-RISK-2 - Fielded model misclassifies targets after update
 
@@ -25,21 +35,3 @@ Wrong operational decisions; loss of trust in the system.
 
 ### Risk controls description
 Release gate with regression benchmark, human sign-off, staged rollout and rollback.
-
-### Initial severity
-High
-
-### Initial harm probability
-Medium
-
-### Initial occurrence probability
-Low
-
-### Residual severity
-High
-
-### Residual harm probability
-Low
-
-### Residual occurrence probability
-Low
