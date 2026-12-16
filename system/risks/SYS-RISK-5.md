@@ -3,6 +3,7 @@ itemId: SYS-RISK-5
 itemType: Risk
 itemTitle: SYS-RISK-5 - Compromise of datalink or command channel
 itemIsRiskControlledBy: SYS-RQ-1, SYS-RQ-3, EDGE-RQ-5
+itemHasParent: KXITM7RF6R5G49Q9ADB733C9YZ4H6JW
 Risk assessment methodologies: FMEA
 ---
 # SYS-RISK-5 - Compromise of datalink or command channel
@@ -22,3 +23,5 @@ Hijacked assets, leaked tactical picture.
 
 ### Risk controls description
 Mutual authentication, encrypted links, command signing, link-loss autonomy.
+
+IEC 61508: 1-7.4

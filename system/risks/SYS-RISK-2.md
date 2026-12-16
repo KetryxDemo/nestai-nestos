@@ -3,6 +3,7 @@ itemId: SYS-RISK-2
 itemType: Risk
 itemTitle: SYS-RISK-2 - Fielded model misclassifies targets after update
 itemIsRiskControlledBy: SYS-RQ-4, EDGE-RQ-6
+itemHasParent: KXITM7RF6R5G49Q9ADB733C9YZ4H6JW
 Risk assessment methodologies: FMEA
 ---
 # SYS-RISK-2 - Fielded model misclassifies targets after update
@@ -22,3 +23,5 @@ Wrong operational decisions; loss of trust in the system.
 
 ### Risk controls description
 Release gate with regression benchmark, human sign-off, staged rollout and rollback.
+
+IEC 61508: 1-7.4
